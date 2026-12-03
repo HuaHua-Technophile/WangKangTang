@@ -6,7 +6,11 @@
 
 这是旺康堂药店微信小程序的前端。首页把轮播、公告和热销商品卡片放在一起。进入公告详情后，可以看到标题、时间、配图和正文。仓库里注册了这两个页面。
 
-[看项目介绍](https://huahua-technophile.github.io/WangKangTang/) · [查看管理端源码](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
+[📢 走一遍公告](#用一条公告验收首页与详情) · [🧭 跟读源码](#源码从哪里读)
+
+[项目网站](https://huahua-technophile.github.io/WangKangTang/) · [🧰 本机调试](#在本机调试) · [管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
+
+给测试接口准备两条公告，一条带图、一条只写标题和正文。先看首页分别怎么显示，再点进去核对详情。这个小例子也能帮你定位「直接打开详情时为什么为空」。
 
 ## 从首页点开一条公告
 
