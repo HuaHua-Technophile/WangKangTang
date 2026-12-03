@@ -8,7 +8,7 @@
 
 [📢 走一遍公告](#用一条公告验收首页与详情) · [🧭 跟读源码](#源码从哪里读)
 
-[项目网站](https://huahua-technophile.github.io/WangKangTang/) · [🧰 本机调试](#在本机调试) · [管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
+[项目页](https://huahua-technophile.github.io/WangKangTang/) · [🧰 调试](#在本机调试) · [管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
 
 给测试接口准备两条公告，一条带图、一条只写标题和正文。先看首页分别怎么显示，再点进去核对详情。这个小例子也能帮你定位「直接打开详情时为什么为空」。
 
