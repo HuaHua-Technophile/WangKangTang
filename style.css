@@ -88,7 +88,14 @@ h2 { font-size: clamp(2.15rem, 4vw, 3.5rem); letter-spacing: -.055em; }
 .steps li { padding: .65rem 0 .85rem .4rem; border-bottom: 1px solid #648375; }
 .steps strong, .steps span { display: block; }
 .steps span { color: #d6e3d7; }
+.help { padding-block: clamp(2.9rem, 6vw, 5rem); }
+.help-items { border-top: 1px solid var(--line); }
+.help-items details { border-bottom: 1px solid var(--line); }
+.help-items summary { padding: .75rem 0; cursor: pointer; font-weight: 700; }
+.help-items summary:focus-visible { outline: 3px solid #b59456; outline-offset: 3px; }
+.help-items details p { margin-bottom: 1rem; max-width: 40rem; color: var(--muted); }
 .footer {
+  border-top: 1px solid var(--line);
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
   gap: .5rem 2rem; min-height: 8.3rem; padding-block: 1.4rem;
 }

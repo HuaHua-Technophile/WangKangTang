@@ -31,6 +31,7 @@
       <nav aria-label="页面导航">
         <a href="#pages">页面导览</a>
         <a href="#run">本机调试</a>
+        <a href="#help">排查</a>
         <a href="https://github.com/HuaHua-Technophile/WangKangTang">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -74,7 +75,7 @@
           <a href="https://github.com/HuaHua-Technophile/WangKangTang/blob/main/miniprogram/pages/bulletinDetail/bulletinDetail.wxml">查看详情模板 <span aria-hidden="true">↗</span></a>
         </article>
       </div>
-      <p class="technical-note">当前项目聚焦首页与公告详情。首页的搜索提示与商品加号是界面元素，源码尚未接通相应的搜索或购物流程。</p>
+      <p class="technical-note">首页和详情共用<a href="https://github.com/HuaHua-Technophile/WangKangTang/blob/main/miniprogram/stores/bulletinStore.ts">内存中的公告列表</a>。搜索框与商品加号目前是界面元素，相应的搜索或购物流程尚未接通。</p>
     </section>
 
     <section class="run" id="run" aria-labelledby="run-title">
@@ -85,10 +86,28 @@
           <a class="button run-button" href="https://github.com/HuaHua-Technophile/WangKangTang/blob/main/README.md#在本机调试">查看调试说明 <span aria-hidden="true">↗</span></a>
         </div>
         <ol class="steps">
-          <li><strong>导入项目</strong><span>在微信开发者工具中打开仓库根目录，使用自己的测试小程序配置，并将接口地址改成获准的测试环境。</span></li>
+          <li><strong>先换成测试接口</strong><span>在导入前修改 <code>BASE_URL</code>。首页一加载就会发起请求。</span></li>
+          <li><strong>导入项目</strong><span>在微信开发者工具中打开仓库根目录，使用自己的测试 AppID 和对应的请求域名配置。</span></li>
           <li><strong>恢复依赖</strong><span>如需恢复，在 <code>miniprogram</code> 目录执行 <code>npm ci</code>，再按需构建小程序 npm 依赖。</span></li>
           <li><strong>运行页面</strong><span>编译后从首页打开公告，核对标题、时间和正文。</span></li>
         </ol>
+      </div>
+    </section>
+
+    <section class="frame help" id="help" aria-labelledby="help-title">
+      <div class="section-lead">
+        <h2 id="help-title">公告没显示？</h2>
+        <p>先确认问题发生在首页加载，还是在从首页进入详情时。</p>
+      </div>
+      <div class="help-items">
+        <details>
+          <summary>首页显示「暂无公告」</summary>
+          <p>在开发者工具的网络面板检查请求是否发到了测试域名，再确认测试接口返回了公告列表。</p>
+        </details>
+        <details>
+          <summary>进入详情后没有内容</summary>
+          <p>先回首页，等卡片加载后再打开公告。详情页按 ID 查找内存里的列表，直接运行详情路由不会重新获取这条公告。</p>
+        </details>
       </div>
     </section>
   </main>
