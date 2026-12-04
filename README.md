@@ -1,6 +1,7 @@
 <a name="旺康堂药店小程序--wangkangtang"></a>
+<a name="-旺康堂药店小程序--wangkangtang"></a>
 
-# 🏪 旺康堂药店小程序 · WangKangTang
+# 🏪 旺康堂小程序
 
 <p align="center">
   <img src="docs/showcase/banner.jpg" width="960" alt="旺康堂药店小程序封面，柜台上的公告折页和琥珀色玻璃瓶">
@@ -8,15 +9,16 @@
 
 **点开一条公告，看清它如何从首页进入详情。** 旺康堂的微信小程序前端包含首页与公告详情。首页还有轮播和热销商品卡片，详情会显示标题、时间、配图和正文。
 
-[📢 看公告样例](#从首页点开一条公告) · [🧪 核对首页与详情](#用一条公告验收首页与详情)
+[📢 公告样例](#从首页点开一条公告) · [🧪 测试详情](#用一条公告验收首页与详情)
 
-[项目介绍](https://huahua-technophile.github.io/WangKangTang/) · [🧰 调试](#在本机调试) · [配套管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
+[项目页](https://huahua-technophile.github.io/WangKangTang/) · [🧰 调试](#在本机调试) · [管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
 
 *封面为生成插图。*
 
 <a name="从首页点开一条公告"></a>
+<a name="-从首页点开一条公告"></a>
 
-## 📢 从首页点开一条公告
+## 📢 从首页打开公告
 
 [![两条虚构公告的首页显示示意。无封面时显示公告标题，有封面时显示公告配图。](docs/showcase/bulletin-cards.png)](docs/showcase/bulletin-cards.png)
 
