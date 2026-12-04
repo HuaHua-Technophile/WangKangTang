@@ -1,18 +1,26 @@
-# 旺康堂药店小程序 · WangKangTang
+<a name="旺康堂药店小程序--wangkangtang"></a>
 
-![生成插图：柜台上的空白公告折页与琥珀色玻璃瓶](docs/showcase/banner.jpg)
+# 🏪 旺康堂药店小程序 · WangKangTang
+
+<p align="center">
+  <img src="docs/showcase/banner.jpg" width="960" alt="旺康堂药店小程序封面，柜台上的公告折页和琥珀色玻璃瓶">
+</p>
+
+**点开一条公告，看清它如何从首页进入详情。** 旺康堂的微信小程序前端包含首页与公告详情。首页还有轮播和热销商品卡片，详情会显示标题、时间、配图和正文。
+
+[📢 看公告样例](#从首页点开一条公告) · [🧪 核对首页与详情](#用一条公告验收首页与详情)
+
+[项目介绍](https://huahua-technophile.github.io/WangKangTang/) · [🧰 调试](#在本机调试) · [配套管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
 
 *封面为生成插图。*
 
-这是旺康堂药店微信小程序的前端。首页把轮播、公告和热销商品卡片放在一起。进入公告详情后，可以看到标题、时间、配图和正文。仓库里注册了这两个页面。
+<a name="从首页点开一条公告"></a>
 
-[📢 走一遍公告](#用一条公告验收首页与详情) · [🧭 跟读源码](#源码从哪里读)
+## 📢 从首页点开一条公告
 
-[项目页](https://huahua-technophile.github.io/WangKangTang/) · [🧰 调试](#在本机调试) · [管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
+[![两条虚构公告的首页显示示意。无封面时显示公告标题，有封面时显示公告配图。](docs/showcase/bulletin-cards.png)](docs/showcase/bulletin-cards.png)
 
-给测试接口准备两条公告，一条带图、一条只写标题和正文。先看首页分别怎么显示，再点进去核对详情。这个小例子也能帮你定位「直接打开详情时为什么为空」。
-
-## 从首页点开一条公告
+*上图使用虚构公告演示首页的两种显示方式。*
 
 首页请求公告列表后，把结果放进共享状态。点击一条公告会把 ID 传给详情页。详情页从当前列表找到对应条目，用 `mp-html` 显示正文，并在有配图时显示图片。公告没有封面图时，首页直接显示标题。
 
@@ -20,21 +28,9 @@
 
 首页也有搜索框和商品卡片上的加号。这两个入口在当前源码中没有接上对应操作。
 
-## 在本机调试
+<a name="用一条公告验收首页与详情"></a>
 
-1. 克隆仓库。在打开开发者工具前，先到 [`miniprogram/api/request.ts`](miniprogram/api/request.ts) 把预置的 `BASE_URL` 换成你有权访问的测试接口。首页一加载就会请求轮播、公告和热销商品，测试数据中的配图与富文本图片也应指向测试资源。
-2. 在[微信开发者工具](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html)中导入仓库根目录，选择自己的测试 AppID，并为它配置测试请求域名。项目配置会在 `miniprogram/` 下编译 TypeScript 和 Sass。
-3. 仓库已经带有构建过的 npm 组件。需要重新生成时，在 `miniprogram/` 下运行 `npm ci`，然后在开发者工具中[构建 npm](https://developers.weixin.qq.com/miniprogram/dev/devtools/npm.html)。
-4. 在开发者工具中编译项目，先从首页加载测试公告，再点一条进入详情，核对图片和正文显示。
-
-后端接口服务需单独准备，[管理端仓库](https://github.com/HuaHua-Technophile/WangKangTangAdmin)保存的是管理界面源码。
-
-### 公告没显示，先查哪里
-
-- **首页显示「暂无公告」。** 在开发者工具的网络面板核对请求实际发到了哪个域名，再检查测试接口是否返回公告列表。
-- **详情页空白。** 回到首页，等公告卡片出现后再点进去。详情页按传入 ID 查找当前内存中的列表，不会单独请求一条公告。
-
-## 用一条公告验收首页与详情
+## 🧪 用一条公告验收首页与详情
 
 [![旺康堂公告流程图，首页加载列表并保存共享状态，点击公告传入 ID，详情读取同一条公告](docs/showcase/announcement-flow.jpg)](docs/showcase/announcement-flow.jpg)
 
@@ -48,7 +44,25 @@
 
 核对测试公告时使用自己的配图和示例文字。首页轮播和显示热销商品都从测试接口拿数据，源码里的搜索框和商品加号暂时没有完整后续流程。
 
-## 源码从哪里读
+<a name="在本机调试"></a>
+
+## 🧰 在本机调试
+
+1. 克隆仓库。在打开开发者工具前，先到 [`miniprogram/api/request.ts`](miniprogram/api/request.ts) 把预置的 `BASE_URL` 换成你有权访问的测试接口。首页一加载就会请求轮播、公告和热销商品，测试数据中的配图与富文本图片也应指向测试资源。
+2. 在[微信开发者工具](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html)中导入仓库根目录，选择自己的测试 AppID，并为它配置测试请求域名。项目配置会在 `miniprogram/` 下编译 TypeScript 和 Sass。
+3. 仓库已经带有构建过的 npm 组件。需要重新生成时，在 `miniprogram/` 下运行 `npm ci`，然后在开发者工具中[构建 npm](https://developers.weixin.qq.com/miniprogram/dev/devtools/npm.html)。
+4. 在开发者工具中编译项目，先从首页加载测试公告，再点一条进入详情，核对图片和正文显示。
+
+后端接口服务需单独准备，[管理端仓库](https://github.com/HuaHua-Technophile/WangKangTangAdmin)保存的是管理界面源码。
+
+### 公告没显示，先查哪里
+
+- **首页显示「暂无公告」。** 在开发者工具的网络面板核对请求实际发到了哪个域名，再检查测试接口是否返回公告列表。
+- **详情页空白。** 回到首页，等公告卡片出现后再点进去。详情页按传入 ID 查找当前内存中的列表，不会单独请求一条公告。
+
+<a name="源码从哪里读"></a>
+
+## 🗂️ 源码从哪里读
 
 | 路径 | 对应内容 |
 | --- | --- |
