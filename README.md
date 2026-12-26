@@ -10,10 +10,11 @@
   <a href="#guide-2"><img alt="测试用例" src="https://img.shields.io/badge/%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
 **点开一条公告，看清它如何从首页进入详情。** 旺康堂的微信小程序前端包含首页与公告详情。首页还有轮播和热销商品卡片，详情会显示标题、时间、配图和正文。
+
+</div>
 
 <div align="center">
 
@@ -21,10 +22,11 @@
 
 </div>
 
-</td></tr>
-</table>
+<div align="center">
 
 *封面为生成插图。*
+
+</div>
 
 <a name="从首页点开一条公告"></a>
 <a name="-从首页点开一条公告"></a>
@@ -33,9 +35,17 @@
 
 ## 📢 从首页打开公告
 
-[![两条虚构公告的首页显示示意。无封面时显示公告标题，有封面时显示公告配图。](docs/showcase/bulletin-cards.png)](docs/showcase/bulletin-cards.png)
+<div align="center">
+
+[![两条虚构公告的首页显示示意。无封面时显示公告标题，有封面时显示公告配图。](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTang@main/docs/showcase/bulletin-cards.png)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTang@main/docs/showcase/bulletin-cards.png)
+
+</div>
+
+<div align="center">
 
 *上图使用虚构公告演示首页的两种显示方式。*
+
+</div>
 
 首页请求公告列表后，把结果放进共享状态。点击一条公告会把 ID 传给详情页。详情页从当前列表找到对应条目，用 `mp-html` 显示正文，并在有配图时显示图片。公告没有封面图时，首页直接显示标题。
 
@@ -49,7 +59,11 @@
 
 ## 🧪 用一条公告验收首页与详情
 
-[![旺康堂公告流程图，首页加载列表并保存共享状态，点击公告传入 ID，详情读取同一条公告](docs/showcase/announcement-flow.jpg)](docs/showcase/announcement-flow.jpg)
+<div align="center">
+
+[![旺康堂公告流程图，首页加载列表并保存共享状态，点击公告传入 ID，详情读取同一条公告](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTang@main/docs/showcase/announcement-flow.jpg)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTang@main/docs/showcase/announcement-flow.jpg)
+
+</div>
 
 准备一条只有标题和正文的测试公告，再准备一条带配图的。首页卡片和详情页表现不同，分别打开两条就能看出来。
 
