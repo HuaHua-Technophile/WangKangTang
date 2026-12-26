@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/showcase/banner.jpg" width="960" alt="旺康堂药店小程序封面，柜台上的公告折页和琥珀色玻璃瓶">
+  <img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/WangKangTang@main/docs/showcase/banner.jpg" width="960" alt="旺康堂药店小程序封面，柜台上的公告折页和琥珀色玻璃瓶">
 </p>
 
 <h1 align="center"><a name="旺康堂药店小程序--wangkangtang"></a><a name="-旺康堂药店小程序--wangkangtang"></a><a name="-旺康堂小程序"></a>🏪 旺康堂小程序</h1>
