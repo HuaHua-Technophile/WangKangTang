@@ -1,22 +1,35 @@
-<a name="旺康堂药店小程序--wangkangtang"></a>
-<a name="-旺康堂药店小程序--wangkangtang"></a>
-
-# 🏪 旺康堂小程序
-
 <p align="center">
   <img src="docs/showcase/banner.jpg" width="960" alt="旺康堂药店小程序封面，柜台上的公告折页和琥珀色玻璃瓶">
 </p>
 
+<h1 align="center"><a name="旺康堂药店小程序--wangkangtang"></a><a name="-旺康堂药店小程序--wangkangtang"></a><a name="-旺康堂小程序"></a>🏪 旺康堂小程序</h1>
+
+<div align="center">
+  <a href="#guide-3"><img alt="微信小程序" src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F-6252ac?style=flat-square"></a>
+  <a href="#guide-1"><img alt="公告详情" src="https://img.shields.io/badge/%E5%85%AC%E5%91%8A%E8%AF%A6%E6%83%85-087c90?style=flat-square"></a>
+  <a href="#guide-2"><img alt="测试用例" src="https://img.shields.io/badge/%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
+
 **点开一条公告，看清它如何从首页进入详情。** 旺康堂的微信小程序前端包含首页与公告详情。首页还有轮播和热销商品卡片，详情会显示标题、时间、配图和正文。
 
-[📢 公告样例](#从首页点开一条公告) · [🧪 测试详情](#用一条公告验收首页与详情)
+<div align="center">
 
-[项目页](https://huahua-technophile.github.io/WangKangTang/) · [🧰 调试](#在本机调试) · [管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
+[📢 公告样例](#从首页点开一条公告) · [🧪 测试详情](#用一条公告验收首页与详情)<br>[项目页](https://huahua-technophile.github.io/WangKangTang/) · [🧰 调试](#在本机调试) · [管理端](https://github.com/HuaHua-Technophile/WangKangTangAdmin)
+
+</div>
+
+</td></tr>
+</table>
 
 *封面为生成插图。*
 
 <a name="从首页点开一条公告"></a>
 <a name="-从首页点开一条公告"></a>
+
+<a name="guide-1"></a>
 
 ## 📢 从首页打开公告
 
@@ -31,6 +44,8 @@
 首页也有搜索框和商品卡片上的加号。这两个入口在当前源码中没有接上对应操作。
 
 <a name="用一条公告验收首页与详情"></a>
+
+<a name="guide-2"></a>
 
 ## 🧪 用一条公告验收首页与详情
 
@@ -47,6 +62,8 @@
 核对测试公告时使用自己的配图和示例文字。首页轮播和显示热销商品都从测试接口拿数据，源码里的搜索框和商品加号暂时没有完整后续流程。
 
 <a name="在本机调试"></a>
+
+<a name="guide-3"></a>
 
 ## 🧰 在本机调试
 
